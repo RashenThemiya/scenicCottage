@@ -29,11 +29,14 @@ jobs:
 
       - run: npm run check
 
+      # Reports where Pages serves the site: "" for a custom domain, "/<repo>" otherwise.
+      - id: pages
+        uses: actions/configure-pages@v5
+
       - name: Build
         run: |
-          REPO="${{ github.event.repository.name }}"
-          # A "<user>.github.io" repo is served from the domain root; any other repo from "/<repo>/".
-          if [[ "$REPO" == *.github.io ]]; then export BASE_PATH="/"; else export BASE_PATH="/$REPO/"; fi
+          export BASE_PATH="${{ steps.pages.outputs.base_path }}/"
+          echo "Building for base path: $BASE_PATH"
           npm run build
           # Lets direct links such as /rooms load the app instead of GitHub's 404 page.
           cp dist/index.html dist/404.html
