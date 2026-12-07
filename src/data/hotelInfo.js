@@ -1,0 +1,21 @@
+export const HotelDetails = {
+    name: "Scenic Cottage",
+    location: "Sigiriya, Sri Lanka",
+    contact: "+94 740558858",
+    email: "sceniccottagesigiriya@gmail.com",
+    image: "/images/BookingPage/IMG_9964.JPG",
+    description: "Experience tranquility and natural beauty at Scenic Cottage Sigiriya.",
+    rating: 4.8,
+    checkIn: "2:00 PM",
+    checkOut: "11:00 AM",
+    facilities: [
+        "Free WiFi",
+        "Air Conditioning",
+        "Room Service",
+        "Restaurant & Bar",
+        "Free Parking",
+    ],
+    address: "Sigiriya Road, Inamaluwa, 21124 Sigiriya, Sri Lanka",
+    website: "https://www.sceniccottage.com",
+    whatsapp: "+94 740558858",
+};

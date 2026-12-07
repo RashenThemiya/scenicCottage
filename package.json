@@ -1,0 +1,39 @@
+{
+  "name": "scenic-cottage-vite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check.js && node scripts/test-apps-script.js",
+    "apps-script:export": "node scripts/export-apps-script.js",
+    "images:optimize": "node scripts/optimize-images.js"
+  },
+  "dependencies": {
+    "@fullcalendar/daygrid": "6.1.19",
+    "@fullcalendar/interaction": "6.1.19",
+    "@fullcalendar/react": "6.1.19",
+    "@fullcalendar/timegrid": "6.1.19",
+    "country-list": "2.4.1",
+    "lucide-react": "0.552.0",
+    "motion": "12.23.24",
+    "react": "19.1.0",
+    "react-datepicker": "8.10.0",
+    "react-dom": "19.1.0",
+    "react-icons": "5.5.0",
+    "react-phone-number-input": "3.4.14",
+    "react-router-dom": "7.18.4",
+    "react-select": "5.10.2",
+    "react-slick": "0.31.0",
+    "slick-carousel": "1.8.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.14",
+    "@vitejs/plugin-react": "5.0.4",
+    "tailwindcss": "4.1.14",
+    "sharp": "0.35.5",
+    "vite": "7.3.7"
+  }
+}

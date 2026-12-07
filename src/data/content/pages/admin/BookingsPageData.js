@@ -1,0 +1,30 @@
+// Editable display text and static content for src/pages/admin/BookingsPage.jsx.
+export const copy = {
+  "loading": "Loading...",
+  "all_bookings": "All Bookings",
+  "id": "ID",
+  "customer": "Customer",
+  "room": "Room",
+  "checkin_date": "Check-In Date",
+  "checkin_time": "Check-In Time",
+  "checkout_date": "Check-Out Date",
+  "checkout_time": "Check-Out Time",
+  "actions": "Actions",
+  "text": "▼",
+  "edit": "Edit",
+  "delete": "Delete",
+  "customer_details": "👤 Customer Details",
+  "name": "Name:",
+  "passport": "Passport:",
+  "nic": "NIC:",
+  "address": "Address:",
+  "contact": "Contact:",
+  "room_details": "🏨 Room Details",
+  "id_2": "ID:",
+  "additional_details": "🛠️ Additional Details",
+  "vehicle_support": "Vehicle Support:",
+  "meal": "Meal:",
+  "guide": "Guide:",
+  "no_bookings_found": "No bookings found."
+};
+
